@@ -3,6 +3,8 @@ author: Sorunome
 avatar: https://codeberg.org/avatars/638e1e7a237267127beefda79b0bfd96abe1723007856b50bee5e76e7c4ab65c
 categories:
 - utility
+color: '#b8cad6'
+color_bg: '#6e7880'
 created: '2026-09-06T12:27:41Z'
 description: BOSS Tool is a utility to help you debug your BOSS/SpotPass data
 download_page: https://codeberg.org/sorunome/bosstool/releases

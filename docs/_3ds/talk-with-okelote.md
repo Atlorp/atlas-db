@@ -3,6 +3,8 @@ author: igor360
 avatar: https://codeberg.org/avatars/56f77c322f0dff69cccd2b522790948e68b8a89ed2e98ea6726092733ce5c736
 categories:
 - game
+color: '#897e38'
+color_bg: '#807534'
 created: '2026-08-13T18:42:48Z'
 description: want to talk with somebody? talk with okelote!
 download_page: https://codeberg.org/igor360/talk-with-okelote/releases
