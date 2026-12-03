@@ -11,7 +11,7 @@ description: Custom Minecraft Classic / ClassiCube client written in C  from scr
 download_page: https://www.classicube.net/download/3ds
 downloads:
   ClassiCube-3ds.3dsx:
-    size: 783844
+    size: 783928
     size_str: 765 KiB
     url: https://cdn.classicube.net/client/latest/ClassiCube-3ds.3dsx
   ClassiCube-3ds.cia:
@@ -34,7 +34,7 @@ qr:
   ClassiCube-3ds.cia: https://db.universal-team.net/assets/images/qr/classicube-3ds-cia.png
   ClassiCube.nds: https://db.universal-team.net/assets/images/qr/classicube-nds.png
 source: https://github.com/ClassiCube/ClassiCube
-stars: 2104
+stars: 2105
 systems:
 - 3DS
 - DS
