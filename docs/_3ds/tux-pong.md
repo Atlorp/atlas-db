@@ -8,14 +8,14 @@ description: A fork of the Scratch Version of Nate Pong, built on the Scratch Ev
   runtime. Based on Tux,the mascot for Linux,and Konqi,the mascot for KDE.
 download_page: https://github.com/git-effl/Tux-Pong/releases
 downloads:
-  tuxpong.3dsx:
-    size: 35610312
-    size_str: 33 MiB
-    url: https://github.com/git-effl/Tux-Paddle/releases/download/v1.2/tuxpong.3dsx
-  tuxpong.cia:
-    size: 34005952
+  tuxpaddle.3dsx:
+    size: 35744124
+    size_str: 34 MiB
+    url: https://github.com/git-effl/Tux-Paddle/releases/download/v1.3/tuxpaddle.3dsx
+  tuxpaddle.cia:
+    size: 34141120
     size_str: 32 MiB
-    url: https://github.com/git-effl/Tux-Paddle/releases/download/v1.2/tuxpong.cia
+    url: https://github.com/git-effl/Tux-Paddle/releases/download/v1.3/tuxpaddle.cia
 github: git-effl/Tux-Pong
 icon: https://raw.githubusercontent.com/git-effl/Tux-Pong/refs/heads/main/gfx/icon.png
 image: https://raw.githubusercontent.com/git-effl/Tux-Pong/refs/heads/main/gfx/3ds/banner.png
@@ -25,7 +25,7 @@ license_name: 'Main App: GNU Lesser General Public License v3.0 / MIT License / 
   CC BY-SA 3.0 / SIL Open Font License '
 llm_generation: 'no'
 qr:
-  tuxpong.cia: https://db.universal-team.net/assets/images/qr/tuxpong-cia.png
+  tuxpaddle.cia: https://db.universal-team.net/assets/images/qr/tuxpaddle-cia.png
 source: https://github.com/git-effl/Tux-Paddle
 stars: 0
 systems:
@@ -33,18 +33,10 @@ systems:
 title: Tux Pong!
 unique_ids:
 - '0x3258'
-update_notes: '<p>THAT ONE TITLE IS BACK.<br>
-
-  BACK TO 1.0RC3.<br>
-
-  NOW WORKS ON 3DS AND WII U.<br>
-
-  ONLINE MULTIPLAYER STILL WONT WORK.<br>
-
-  PSVITA COMING SOON.</p>'
-updated: '2026-11-29T12:50:26Z'
-version: v1.2
-version_title: Welcome back for real,Tux Pong!
+update_notes: <p>Now on PSVita!</p>
+updated: '2026-12-06T09:10:25Z'
+version: v1.3
+version_title: Tux Paddle!
 ---
 Description:
 A fork of the Scratch Version of Nate Pong, built on the Scratch Everywhere! runtime. Based on Tux,the mascot for Linux,and Konqi,the mascot for KDE.
