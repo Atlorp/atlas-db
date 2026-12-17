@@ -10,10 +10,10 @@ description: 'Nimbus with a third network: switch a 3DS between Nintendo, Preten
   and Protarium. Fork of Pretendo''s Nimbus, GPL-3.0.'
 download_page: https://github.com/Protarium-Network/nimbus-protarium/releases
 downloads:
-  Nimbus-Protarium-2.2.2.zip:
-    size: 2360443
+  Nimbus-Protarium-2.3.0.zip:
+    size: 2349773
     size_str: 2 MiB
-    url: https://github.com/Protarium-Network/nimbus-protarium/releases/download/protarium-v2.2.2/Nimbus-Protarium-2.2.2.zip
+    url: https://github.com/Protarium-Network/nimbus-protarium/releases/download/protarium-v2.3.0/Nimbus-Protarium-2.3.0.zip
 github: Protarium-Network/nimbus-protarium
 icon: https://raw.githubusercontent.com/Protarium-Network/nimbus-protarium/main/app/meta/icon.png
 image: https://raw.githubusercontent.com/Protarium-Network/nimbus-protarium/main/app/meta/banner.png
@@ -30,9 +30,11 @@ title: nimbus-protarium
 unique_ids:
 - '0xD40D2'
 - '0xD40D3'
-update_notes: '<p dir="auto">Nimbus Protarium 2.2.2: removed the slogan from the top
-  screen banner. No other changes since 2.2.1 (still protarium.online).</p>'
-updated: '2026-10-23T18:44:35Z'
-version: protarium-v2.2.2
-version_title: Nimbus Protarium 2.2.2
+update_notes: '<p dir="auto">Protarium Connect is now built into Nimbus (no separate
+  app). Fixes the NAT check: the nncs patch still pointed at the dead protarium.lol,
+  so Pokemon trades/battles and other P2P features could not connect; it now uses
+  protarium.online. See README.txt in the zip for install/update steps.</p>'
+updated: '2026-12-16T15:37:20Z'
+version: protarium-v2.3.0
+version_title: Nimbus Protarium 2.3.0 (all-in-one)
 ---
