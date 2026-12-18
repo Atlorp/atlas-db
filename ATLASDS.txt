@@ -61,7 +61,7 @@ SPF	nds	ANY	1.1	Harrison	https://github.com/harrisonmg/SPF/releases/download/1.1
 jEnesisDS	nds	ANY	v0.7.4	Lordus	https://db.universal-team.net/assets/files/JEnesisDS0174.zip	JEnesisDS0174.zip	139176	https://db.universal-team.net/assets/images/images/jenesisds.png	jEnesisDS.nds	jEnesisDS.nds
 ds-micpassthrough	nds	ANY	v2.1.0	Korbo	https://github.com/korbosoft/ds-micpassthrough/releases/download/v2.1.0/ds-micpassthrough.nds	ds-micpassthrough.nds	179200	https://raw.githubusercontent.com/korbosoft/ds-micpassthrough/main/icon.png
 NDSForwarder-DSi	nds	ANY	v0.3.1	lifehackerhansol	https://github.com/lifehackerhansol/NDSForwarder-DSi/releases/download/v0.3.1/NDSForwarder.nds	NDSForwarder.nds	589824	https://db.universal-team.net/assets/images/icons/ndsforwarder-dsi.png
-ftpd	nds	ANY	v3.2.1	mtheall	https://github.com/mtheall/ftpd/releases/download/v3.2.1/ftpd.nds	ftpd.nds	431104	https://raw.githubusercontent.com/mtheall/ftpd/master/meta/banner.png
+ftpd	nds	ANY	v3.2.1	Michael Theall	https://github.com/mtheall/ftpd/releases/download/v3.2.1/ftpd.nds	ftpd.nds	431104	https://raw.githubusercontent.com/mtheall/ftpd/master/meta/banner.png
 kirikou	nds	ANY	v1.0.2	rayasticot	https://github.com/rayasticot/kirikou/releases/download/v1.0.2/kirikou2.nds	kirikou2.nds	8355840	https://db.universal-team.net/assets/images/icons/kirikou.png
 dslibris	nds	ANY	v1.5.2-2	Ray Haleblian	https://github.com/rhaleblian/dslibris/releases/download/v1.5.2-2/dslibris-1.5.2-2.zip	dslibris-1.5.2-2.zip	1242044	https://db.universal-team.net/assets/images/images/dslibris.png
 3DSLink	nds	ANY	1.0.0	Samantha	https://github.com/s4ammy/3DSLink/releases/download/1.0.0/3DSLink.cia	3DSLink.cia	1360832	https://raw.githubusercontent.com/s4ammy/3DSLink/main/meta/banner.png
