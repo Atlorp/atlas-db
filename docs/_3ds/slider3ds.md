@@ -3,6 +3,8 @@ author: boomo
 avatar: https://avatars.githubusercontent.com/u/26690175?v=4
 categories:
 - game
+color: '#686868'
+color_bg: '#686868'
 created: '2026-10-11T15:07:09Z'
 description: A 3DS port of the puzzle sliding game, Slider
 download_page: https://github.com/randomerz/Slider3DS/releases

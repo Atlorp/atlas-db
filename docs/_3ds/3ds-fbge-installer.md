@@ -3,6 +3,8 @@ author: AtexBg
 avatar: https://avatars.githubusercontent.com/u/151460611?v=4
 categories:
 - utility
+color: '#bfc3c2'
+color_bg: '#7d807f'
 created: '2026-05-01T15:50:20Z'
 description: A simple tool to install the 3DS-FBGE program on the 3DS (Linux package
   partially included)

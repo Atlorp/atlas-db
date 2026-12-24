@@ -3,6 +3,8 @@ author: gamestabled
 avatar: https://avatars.githubusercontent.com/u/55638330?v=4
 categories:
 - utility
+color: '#a77842'
+color_bg: '#805c32'
 created: '2020-11-13T05:12:21Z'
 description: 'An item randomizer for The Legend of Zelda: Ocarina of Time 3D'
 download_filter: \.(3dsx|cia)$
