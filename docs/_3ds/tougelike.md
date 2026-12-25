@@ -3,6 +3,8 @@ author: noeljustin
 avatar: https://avatars.githubusercontent.com/u/10400593?v=4
 categories:
 - game
+color: '#272626'
+color_bg: '#272626'
 created: '2026-11-10T16:26:25Z'
 description: Night racing roguelike on Japanese mountain roads.
 download_filter: ^tougelike\.(cia|3dsx)$

@@ -118,5 +118,4 @@ update_notes: '<h2 dir="auto">Changes</h2>
 updated: '2026-12-23T14:46:53Z'
 version: v0.2.3
 version_title: v0.2.3
-wiki: https://github.com/KaykCaputo/Whats3DS/wiki
 ---

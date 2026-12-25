@@ -166,5 +166,4 @@ update_notes: '<h1 dir="auto">0.12.3.6</h1>
 updated: '2026-12-15T19:21:51Z'
 version: 0.12.3.6
 version_title: topos 0.12.3.6
-wiki: https://github.com/mockmodular/topos_3ds-video-player/wiki
 ---

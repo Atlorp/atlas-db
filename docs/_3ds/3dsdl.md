@@ -3,6 +3,8 @@ author: Ankush Singh
 avatar: https://avatars.githubusercontent.com/u/50258860?v=4
 categories:
 - utility
+color: '#cceeee'
+color_bg: '#6d8080'
 created: '2026-08-30T18:15:19Z'
 description: Download files straight onto your Nintendo 3DS from a URL or QR code
 download_filter: .(cia|3dsx)$

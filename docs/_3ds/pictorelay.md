@@ -3,6 +3,8 @@ author: HollowOwl
 avatar: https://avatars.githubusercontent.com/u/282730519?v=4
 categories:
 - app
+color: '#b7b8ba'
+color_bg: '#7d7e80'
 created: '2026-10-13T01:53:30Z'
 description: Real online PictoChat between DS, 3DS, PC and Mobile
 download_page: https://github.com/ShinMikite/PictoRelay-3DS/releases
@@ -14,6 +16,7 @@ downloads:
 github: ShinMikite/PictoRelay-3DS
 icon: https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/icon.png
 image: https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/banner.png
+image_length: 24701
 layout: app
 llm_generation: 'yes'
 qr:

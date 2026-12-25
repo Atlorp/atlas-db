@@ -3,6 +3,8 @@ author: Just-a-Spider
 avatar: https://avatars.githubusercontent.com/u/120763283?v=4
 categories:
 - utility
+color: '#3b3b3a'
+color_bg: '#3b3b3a'
 created: '2025-02-10T01:38:42Z'
 description: Vide-coded app that allows to see RAM, GPU and CPU stats from a linux
   PC in a browser or a 3DS console.
@@ -84,7 +86,6 @@ update_notes: '<h2 dir="auto">What''s New in v0.3.6</h2>
 updated: '2026-12-17T02:21:18Z'
 version: v0.3.6
 version_title: v0.3.6
-wiki: https://github.com/Just-a-Spider/SysMon/wiki
 ---
 **IMPORTANT: This app requires the companion server to be running on your PC!**
 

@@ -19,8 +19,8 @@ downloads:
     size_str: 618 KiB
     url: https://cdn.classicube.net/client/latest/ClassiCube-3ds.cia
   ClassiCube.nds:
-    size: 721408
-    size_str: 704 KiB
+    size: 724480
+    size_str: 707 KiB
     url: https://cdn.classicube.net/client/latest/ClassiCube.nds
 github: ClassiCube/ClassiCube
 icon: https://raw.githubusercontent.com/ClassiCube/ClassiCube/master/misc/3ds/icon.png

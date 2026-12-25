@@ -22,6 +22,7 @@ downloads:
 github: SecondaryLifer/StarHaven
 icon: https://raw.githubusercontent.com/SecondaryLifer/StarHaven/main/port/3ds/cia/icon.png
 image: https://raw.githubusercontent.com/SecondaryLifer/StarHaven/main/port/3ds/cia/banner.png
+image_length: 26482
 layout: app
 llm_generation: 'yes'
 preinstall_message: After installing, put your own Paper Mario ROM (EU or US, .z64/.n64/.v64)
@@ -30,7 +31,7 @@ preinstall_message: After installing, put your own Paper Mario ROM (EU or US, .z
 qr:
   StarHaven.cia: https://db.universal-team.net/assets/images/qr/starhaven-cia.png
 source: https://github.com/SecondaryLifer/StarHaven
-stars: 143
+stars: 144
 systems:
 - 3DS
 title: Star Haven

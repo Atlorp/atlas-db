@@ -10,6 +10,7 @@ downloads:
     url: https://www.dropbox.com/scl/fi/nn0m1237u94w161jpvd2r/wfl233.standard.cia?rlkey=ywh1auew0usxt04a31lpy0yq5&st=jw5wipru&dl=1
 icon: http://raw.githubusercontent.com/Atlorp/atlas-db/master/source/images/webfishingicon.jpg
 image: http://raw.githubusercontent.com/Atlorp/atlas-db/master/source/images/webfishingbanner.jpg
+image_length: 35199
 layout: app
 llm_generation: unknown
 qr:
