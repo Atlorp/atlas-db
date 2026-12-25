@@ -16,7 +16,6 @@ downloads:
 github: ShinMikite/PictoRelay-3DS
 icon: https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/icon.png
 image: https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/banner.png
-image_length: 24701
 layout: app
 llm_generation: 'yes'
 qr:
