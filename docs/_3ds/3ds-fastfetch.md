@@ -3,8 +3,6 @@ author: xPsycho999
 avatar: https://avatars.githubusercontent.com/u/47577362?v=4
 categories:
 - utility
-color: '#4d5261'
-color_bg: '#4d5261'
 created: '2026-06-20T01:49:35Z'
 description: A fastfetch-style system info tool for the Nintendo 3DS
 download_page: https://github.com/xPsycho999/3ds-fastfetch/releases
@@ -71,4 +69,5 @@ update_notes: '<p dir="auto">Most of this release is the work of <a class="user-
 updated: '2026-12-24T18:33:35Z'
 version: v1.1.0
 version_title: 3ds-fastfetch v1.1.0
+wiki: https://github.com/xPsycho999/3ds-fastfetch/wiki
 ---

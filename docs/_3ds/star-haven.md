@@ -22,7 +22,6 @@ downloads:
 github: SecondaryLifer/StarHaven
 icon: https://raw.githubusercontent.com/SecondaryLifer/StarHaven/main/port/3ds/cia/icon.png
 image: https://raw.githubusercontent.com/SecondaryLifer/StarHaven/main/port/3ds/cia/banner.png
-image_length: 26482
 layout: app
 llm_generation: 'yes'
 preinstall_message: After installing, put your own Paper Mario ROM (EU or US, .z64/.n64/.v64)

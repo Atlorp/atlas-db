@@ -30,7 +30,6 @@ downloads:
 github: gamerboyrts-a11y/twviewer
 icon: https://raw.githubusercontent.com/gamerboyrts-a11y/twviewer/main/icon.png
 image: https://raw.githubusercontent.com/gamerboyrts-a11y/twviewer/main/icon.png
-image_length: 3363
 layout: app
 llm_generation: unknown
 qr:
@@ -124,4 +123,5 @@ update_notes: '<p dir="auto">TwViewer 1.0.8 is available for New Nintendo 3DS, N
 updated: '2026-12-13T03:47:37Z'
 version: v1.0.8
 version_title: TwViewer v1.0.8
+wiki: https://github.com/gamerboyrts-a11y/twviewer/wiki
 ---

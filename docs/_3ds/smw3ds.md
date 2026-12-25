@@ -87,6 +87,7 @@ update_notes: '<p dir="auto">A small fix to 1.2.0''s tall widescreen view.</p>
 updated: '2026-12-24T11:51:27Z'
 version: v1.2.1
 version_title: smw3ds 1.2.1
+wiki: https://github.com/VibeMonkey999/smw3ds/wiki
 ---
 A native port of Super Mario World to the Nintendo 3DS, built on [snesrev/smw](https://github.com/snesrev/smw), a C reimplementation of the SNES game. It is not an emulator: the game runs as native ARM code and the 3DS GPU draws the picture.
 
