@@ -65,5 +65,4 @@ update_notes: '<p dir="auto">V11.2: 11-Dec-2026 by wavemotion-dave</p>
 updated: '2026-12-11T19:32:32Z'
 version: '11.2'
 version_title: Version 11.2
-wiki: https://github.com/wavemotion-dave/ColecoDS/wiki
 ---

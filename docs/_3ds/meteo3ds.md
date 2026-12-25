@@ -30,7 +30,7 @@ llm_generation: 'yes'
 qr:
   Meteo3DS.cia: https://db.universal-team.net/assets/images/qr/meteo3ds-cia.png
 source: https://github.com/xPsycho999/Meteo3DS
-stars: 5
+stars: 6
 systems:
 - 3DS
 title: Meteo3DS
@@ -72,5 +72,4 @@ update_notes: '<h2 dir="auto">Meteo3DS v1.1.1 — Bug Fixes</h2>
 updated: '2026-12-24T18:23:36Z'
 version: v1.1.1
 version_title: Meteo3DS v1.1.1 — Bug Fixes
-wiki: https://github.com/xPsycho999/Meteo3DS/wiki
 ---

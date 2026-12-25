@@ -3,6 +3,8 @@ author: VibeMonkey999
 avatar: https://avatars.githubusercontent.com/u/361647132?v=4
 categories:
 - game
+color: '#3b3252'
+color_bg: '#3b3252'
 created: '2026-11-26T17:38:04Z'
 description: Native 3DS port of Super Mario World
 download_filter: ^smw3ds\.(3dsx|cia)$

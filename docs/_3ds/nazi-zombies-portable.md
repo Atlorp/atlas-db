@@ -18,6 +18,7 @@ downloads:
 github: nzp-team/nzportable
 icon: https://raw.githubusercontent.com/nzp-team/vril-engine/main/source/platform/ctr/art/icon.png
 image: https://raw.githubusercontent.com/nzp-team/vril-engine/main/source/platform/ctr/art/banner.png
+image_length: 66499
 layout: app
 llm_generation: unknown
 screenshots:
@@ -34,7 +35,7 @@ screenshots:
 - description: Map selection
   url: https://db.universal-team.net/assets/images/screenshots/nazi-zombies-portable/map-selection.png
 source: https://github.com/nzp-team/nzportable
-stars: 910
+stars: 911
 systems:
 - 3DS
 title: 'Nazi Zombies: Portable'
