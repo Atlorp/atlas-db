@@ -15,6 +15,7 @@ downloads:
 github: xPsycho999/freeciv3ds
 icon: https://raw.githubusercontent.com/xPsycho999/freeciv3ds/main/icons/icon.png
 image: https://raw.githubusercontent.com/xPsycho999/freeciv3ds/main/icons/icon-big.png
+image_length: 24271
 layout: app
 license: gpl-2.0
 license_name: GNU General Public License v2.0
@@ -67,5 +68,4 @@ update_notes: '<p dir="auto">Faster:</p>
 updated: '2026-12-25T18:33:43Z'
 version: v0.6.0
 version_title: Freeciv 3DS v0.6.0
-wiki: https://github.com/xPsycho999/freeciv3ds/wiki
 ---

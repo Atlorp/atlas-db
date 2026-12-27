@@ -3,6 +3,8 @@ author: Protarium Network
 avatar: https://avatars.githubusercontent.com/u/320010676?v=4
 categories:
 - utility
+color: '#e66d6d'
+color_bg: '#803c3c'
 created: '2026-10-21T21:36:13Z'
 description: 'Nimbus with a third network: switch a 3DS between Nintendo, Pretendo
   and Protarium. Fork of Pretendo''s Nimbus, GPL-3.0.'
@@ -15,6 +17,7 @@ downloads:
 github: Protarium-Network/nimbus-protarium
 icon: https://raw.githubusercontent.com/Protarium-Network/nimbus-protarium/main/app/meta/icon.png
 image: https://raw.githubusercontent.com/Protarium-Network/nimbus-protarium/main/app/meta/banner.png
+image_length: 6959
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0

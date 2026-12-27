@@ -3,6 +3,8 @@ author: Fredrik Ahlström
 avatar: https://avatars.githubusercontent.com/u/2324920?v=4
 categories:
 - emulator
+color: '#e38f98'
+color_bg: '#805055'
 created: '2021-10-17T19:00:08Z'
 description: Bandai WonderSwan (Color/Crystal) & Benesse PocketChallenge V2 emulator
   for the Nintendo DS(i)/3DS.
@@ -13,7 +15,7 @@ downloads:
     size_str: 152 KiB
     url: https://github.com/FluBBaOfWard/NitroSwan/releases/download/v0.7.8/NitroSwan.zip
 github: FluBBaOfWard/NitroSwan
-icon: https://raw.githubusercontent.com/FluBBaOfWard/NitroSwan/main/WSLogo.bmp
+icon: https://db.universal-team.net/assets/images/icons/nitroswan.png
 image: https://raw.githubusercontent.com/FluBBaOfWard/NitroSwan/main/logo.png
 image_length: 38554
 layout: app
@@ -37,7 +39,6 @@ update_notes: '<ul dir="auto">
 updated: '2026-12-08T18:41:29Z'
 version: v0.7.8
 version_title: NitroSwan V0.7.8
-wiki: https://github.com/FluBBaOfWard/NitroSwan/wiki
 ---
 ### Installation instructions
 

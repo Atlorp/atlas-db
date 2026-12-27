@@ -29,6 +29,7 @@ downloads:
 github: Jaludex/3ds-Jnumcalc
 icon: https://raw.githubusercontent.com/Jaludex/3ds-Jnumcalc/main/assets/icon.png
 image: https://raw.githubusercontent.com/Jaludex/3ds-Jnumcalc/main/assets/banner.png
+image_length: 9316
 layout: app
 license: mit
 license_name: MIT License

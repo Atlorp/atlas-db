@@ -3,6 +3,8 @@ author: Just-a-Spider
 avatar: https://avatars.githubusercontent.com/u/120763283?v=4
 categories:
 - utility
+color: '#3b3b3a'
+color_bg: '#3b3b3a'
 created: '2025-02-10T01:38:42Z'
 description: Vide-coded app that allows to see RAM, GPU and CPU stats from a linux
   PC in a browser or a 3DS console.

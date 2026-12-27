@@ -35,6 +35,7 @@ downloads:
 github: nohsaidnottoplay-blip/Roku-Remote-3DS
 icon: https://raw.githubusercontent.com/nohsaidnottoplay-blip/Roku-Remote-3DS/refs/heads/main/icon.png
 image: https://raw.githubusercontent.com/nohsaidnottoplay-blip/Roku-Remote-3DS/refs/heads/main/banner.png
+image_length: 5181
 layout: app
 license: other
 license_name: Other

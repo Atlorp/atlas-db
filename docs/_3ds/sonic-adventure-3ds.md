@@ -3,6 +3,8 @@ author: Ethan Bar
 avatar: https://avatars.githubusercontent.com/u/191284015?v=4
 categories:
 - game
+color: '#9995ae'
+color_bg: '#706d80'
 created: '2026-11-22T22:12:12Z'
 description: Sonic Adventure (Dreamcast) recompilation project for the New 3DS
 download_page: https://github.com/EthanB100/SARecomp3DS/releases
