@@ -16,7 +16,6 @@ downloads:
 github: FluBBaOfWard/S8DS
 icon: https://db.universal-team.net/assets/images/icons/s8ds.png
 image: https://db.universal-team.net/assets/images/icons/s8ds.png
-image_length: 630
 layout: app
 llm_generation: unknown
 source: https://github.com/FluBBaOfWard/S8DS

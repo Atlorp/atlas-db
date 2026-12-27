@@ -30,7 +30,6 @@ downloads:
 github: wavemotion-dave/StellaDS
 icon: https://db.universal-team.net/assets/images/icons/stellads.png
 image: https://raw.githubusercontent.com/wavemotion-dave/StellaDS/master/arm9/gfx/bgTop.png
-image_length: 10279
 layout: app
 license: gpl-2.0
 license_name: GNU General Public License v2.0
@@ -60,4 +59,5 @@ update_notes: '<p dir="auto">8.5 : 10-Dec-2026 by wavemotion-dave</p>
 updated: '2026-12-10T13:40:44Z'
 version: '8.5'
 version_title: Version 8.5
+wiki: https://github.com/wavemotion-dave/StellaDS/wiki
 ---

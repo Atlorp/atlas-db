@@ -3,8 +3,6 @@ author: oneup03
 avatar: https://avatars.githubusercontent.com/u/53631102?v=4
 categories:
 - game
-color: '#c9963e'
-color_bg: '#805f27'
 created: '2026-11-25T23:34:18Z'
 description: 3DS Port of Banjo-Tooie made using rt64-3ds
 download_filter: ^Tooie3D-3ds\.cia$|^Tooie3D\.3dsx$

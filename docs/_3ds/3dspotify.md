@@ -21,7 +21,6 @@ downloads:
 github: davidabejon/3DSpotify
 icon: https://raw.githubusercontent.com/davidabejon/3DSpotify/refs/heads/main/assets/icon.png
 image: https://raw.githubusercontent.com/davidabejon/3DSpotify/refs/heads/main/assets/banner.png
-image_length: 23664
 layout: app
 license: apache-2.0
 license_name: Apache License 2.0
@@ -76,6 +75,7 @@ updated: '2026-12-18T10:59:26Z'
 version: v1.3.1
 version_title: 3DSpotify v1.3.1
 website: https://davidabejon.github.io/3DSpotify/
+wiki: https://github.com/davidabejon/3DSpotify/wiki
 ---
 **3DSpotify** is an unofficial Spotify client for the Nintendo 3DS that plays music **on the console itself**. Download songs and playlists and listen to them on the go with headphones and the console closed. (downloaded songs are encrypted as Spotify's guidelines, no plain ogg/mp3 files are stored, we do not support piracy)
 

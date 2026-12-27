@@ -5,8 +5,6 @@ categories:
 - app
 - utility
 - media
-color: '#4e6497'
-color_bg: '#425480'
 created: '2026-10-07T18:42:51Z'
 description: 'Visual novel player for Nintendo 3DS: plays VNDS novels from DS, PS
   Vita (incl. Higurashi) and Android ports, with stereoscopic 3D.'

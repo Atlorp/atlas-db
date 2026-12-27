@@ -3,8 +3,6 @@ author: Max Bolhar
 avatar: https://avatars.githubusercontent.com/u/38209425?v=4
 categories:
 - utility
-color: '#4f4c55'
-color_bg: '#4f4c55'
 created: '2026-11-08T07:44:38Z'
 description: Record games, the HOME Menu and apps on your 3DS
 download_page: https://github.com/BolgarMaxym97/3ds-recorder/releases
@@ -529,6 +527,7 @@ updated: '2026-12-25T07:33:28Z'
 version: v2.3.0
 version_title: 3DS Recorder 2.3.0
 website: https://github.com/BolgarMaxym97/3ds-recorder
+wiki: https://github.com/BolgarMaxym97/3ds-recorder/wiki
 ---
 Records the whole console: both screens with game sound, in any game, the HOME Menu or a system app. Press a button combination to start and again to stop, and the video is saved to the SD card. No PC or capture card needed.
 
