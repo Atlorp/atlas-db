@@ -1,0 +1,14 @@
+{
+	"github": "Creckeryop/3dsCookieClicker",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"game",
+		"game-port"
+	],
+	"unique_ids": [
+		62015
+	],
+	"icon": "https://raw.githubusercontent.com/Creckeryop/3dsCookieClicker/master/logo.png"
+}

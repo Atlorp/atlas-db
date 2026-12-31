@@ -1,0 +1,18 @@
+{
+	"github": "LumaTeam/Luma3DS",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"utility"
+	],
+	"llm_generation": "no",
+	"autogen_scripts": true,
+	"archive": {
+		"Luma3DS.*.zip": {
+			"boot.firm": [
+				"boot.firm", "config"
+			]
+		}
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"github": "natsuneco/magic-draw",
+	"title": "Magic Draw",
+	"description": "Super powerful drawing app for 3DS",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"creative"
+	],
+	"icon": "https://raw.githubusercontent.com/natsuneco/magic-draw/refs/heads/main/meta/icon.png",
+	"image": "https://raw.githubusercontent.com/natsuneco/magic-draw/refs/heads/main/meta/banner.png",
+	"unique_ids": [
+		847908
+	]
+}

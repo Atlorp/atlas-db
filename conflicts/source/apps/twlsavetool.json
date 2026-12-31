@@ -1,0 +1,13 @@
+{
+	"github": "TuxSH/TWLSaveTool",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"save-tool"
+	],
+	"unique_ids": [
+		986607
+	],
+	"icon": "https://raw.githubusercontent.com/TuxSH/TWLSaveTool/master/app/IconLarge.png"
+}

@@ -1,0 +1,8 @@
+{
+	"github": "Sunrase/3DSoundboard",
+	"systems": ["3DS"],
+	"categories": ["fun"],
+	"unique_ids": [414336],
+	"image": "https://raw.githubusercontent.com/Sunrase/3DSoundboard/refs/heads/main/banner.png",
+	"icon": "https://raw.githubusercontent.com/Sunrase/3DSoundboard/refs/heads/main/icon.png"
+}

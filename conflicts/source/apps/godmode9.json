@@ -1,0 +1,16 @@
+{
+	"github": "d0k3/GodMode9",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"utility"
+	],
+	"llm_generation": "no",
+	"image": "https://raw.githubusercontent.com/d0k3/GodMode9/master/resources/logo.png",
+	"archive": {
+		"GodMode9.*.zip": {
+			"GodMode9.firm": ["GodMode9.firm", "gm9"]
+		}
+	}
+}

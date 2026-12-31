@@ -1,0 +1,14 @@
+{
+	"github": "npid7/BCSTM-Player",
+	"categories": [
+		"media"
+	],
+	"systems": [
+		"3DS"
+	],
+	"unique_ids": [
+		493875
+	],
+	"icon": "https://raw.githubusercontent.com/npid7/BCSTM-Player/main/app/icon.png",
+	"image": "https://raw.githubusercontent.com/npid7/BCSTM-Player/main/app/banner.png"
+}

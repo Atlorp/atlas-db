@@ -1,0 +1,29 @@
+{
+	"github": "blitzdoughnuts/AnarchDEVKIT",
+	"title": "Anarch",
+	"description": "A suckless FPS game developed by Miloslav Ciz, ported to the 3DS by me using devkitpro.",
+	"author": "drummyfish, blitzdoughnuts",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"game-port"
+	],
+	"image": "https://raw.githubusercontent.com/blitzdoughnuts/AnarchDEVKIT/refs/heads/master/3DS/banner/banner.png",
+	"icon": "https://raw.githubusercontent.com/blitzdoughnuts/AnarchDEVKIT/refs/heads/master/3DS/icon.png",
+	"downloads": {
+		"3DS_1.0.zip": {
+			"url": "https://github.com/blitzdoughnuts/AnarchDEVKIT/raw/refs/heads/master/bin/3DS_1.0.zip"
+		}
+	},
+	"archive": {
+		"3DS_1.0.zip": {
+			"ANARCH.3dsx": [
+				"ANARCH.3dsx"
+			],
+			"ANARCH_QS.3dsx": [
+				"ANARCH_QS.3dsx"
+			]
+		}
+	}
+}
