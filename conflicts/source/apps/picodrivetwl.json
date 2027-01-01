@@ -1,0 +1,11 @@
+{
+	"github": "DS-Homebrew/PicoDriveTWL",
+	"categories": [
+		"emulator"
+	],
+	"systems": [
+		"DS"
+	],
+	"llm_generation": "no",
+	"icon": "https://raw.githubusercontent.com/DS-Homebrew/PicoDriveTWL/refs/heads/master/icon.png"
+}
