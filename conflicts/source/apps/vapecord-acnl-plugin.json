@@ -1,0 +1,37 @@
+{
+	"github": "RedShyGuy/Vapecord-ACNL-Plugin",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"utility"
+	],
+	"license": "PolyForm Noncommercial 1.0.0",
+	"installed_files": ["/Vapecord"],
+	"scripts": {
+		"Plugin (All Regions)": [
+			{
+				"type": "downloadRelease",
+				"repo": "RedShyGuy/Vapecord-ACNL-Plugin",
+				"file": "Vapecord.Public.zip",
+				"output": "/Vapecord.zip"
+			},
+			{
+				"type": "extractFile",
+				"file": "/Vapecord.zip",
+				"input": "^luma/plugins",
+				"output": "/luma/plugins"
+			},
+			{
+				"type": "extractFile",
+				"file": "/Vapecord.zip",
+				"input": "^Vapecord",
+				"output": "/Vapecord"
+			},
+			{
+				"type": "deleteFile",
+				"file": "/Vapecord.zip"
+			}
+		]
+	}
+}

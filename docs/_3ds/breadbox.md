@@ -30,7 +30,7 @@ llm_generation: 'yes'
 qr:
   BreadBox.cia: https://db.universal-team.net/assets/images/qr/breadbox-cia.png
 source: https://github.com/BreadChaser/BreadBox
-stars: 46
+stars: 47
 systems:
 - 3DS
 title: BreadBox

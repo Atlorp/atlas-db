@@ -27,7 +27,7 @@ preinstall_message: To play your games, you must visit the preprocessor website 
 qr:
   cinnamon.cia: https://db.universal-team.net/assets/images/qr/cinnamon-cia.png
 source: https://github.com/Project-Sunshine-Native/cinnamon-runner
-stars: 71
+stars: 72
 systems:
 - 3DS
 title: Cinnamon

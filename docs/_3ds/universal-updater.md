@@ -29,20 +29,31 @@ nightly:
   download_page: https://github.com/Universal-Team/Universal-Updater/releases/tag/git
   downloads:
     Universal-Updater.3dsx:
-      size: 3015512
+      size: 3015636
       size_str: 2 MiB
       url: https://github.com/Universal-Team/Universal-Updater/releases/download/git/Universal-Updater.3dsx
     Universal-Updater.cia:
-      size: 2479040
+      size: 2483136
       size_str: 2 MiB
       url: https://github.com/Universal-Team/Universal-Updater/releases/download/git/Universal-Updater.cia
   qr:
     Universal-Updater.cia: https://db.universal-team.net/assets/images/qr/git/universal-updater-cia.png
-  update_notes: <p dir="auto">TWLBot - Automatic translation import</p>
-  update_notes_md: TWLBot - Automatic translation import
-  updated: '2027-01-01T05:05:58Z'
+  update_notes: '<p dir="auto">Pk11 - Add FOSS filter</p>
+
+    <p dir="auto">I used the copyleft icon because it''s distinct and square, but
+    this does actually filter for anything FOSS well, what it actually does is filter
+    for anything that is not "All Rights Reserved" (or blank) or starting with the
+    "©" symbol, which I have implemented on Universal-DB''s side to mark things properly</p>'
+  update_notes_md: 'Pk11 - Add FOSS filter
+
+
+    I used the copyleft icon because it''s distinct and square, but this does actually
+    filter for anything FOSS well, what it actually does is filter for anything that
+    is not "All Rights Reserved" (or blank) or starting with the "©" symbol, which
+    I have implemented on Universal-DB''s side to mark things properly'
+  updated: '2027-01-02T06:45:59Z'
   version: git
-  version_title: Continuous Build - ba9cbf6
+  version_title: Continuous Build - 9abc371
 qr:
   Universal-Updater.cia: https://db.universal-team.net/assets/images/qr/universal-updater-cia.png
 screenshots:
@@ -83,7 +94,7 @@ screenshots:
 - description: Store selection
   url: https://db.universal-team.net/assets/images/screenshots/universal-updater/store-selection.png
 source: https://github.com/Universal-Team/Universal-Updater
-stars: 1375
+stars: 1377
 systems:
 - 3DS
 title: Universal-Updater
