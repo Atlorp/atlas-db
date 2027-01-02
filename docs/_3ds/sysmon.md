@@ -34,6 +34,42 @@ layout: app
 license: mit
 license_name: MIT License
 llm_generation: 'yes'
+prerelease:
+  download_page: https://github.com/Just-a-Spider/SysMon/releases/tag/v0.5.0-dev.1
+  downloads:
+    SHA256SUMS.txt:
+      size: 730
+      size_str: 730 Bytes
+      url: https://github.com/Just-a-Spider/SysMon/releases/download/v0.5.0-dev.1/SHA256SUMS.txt
+    sysmon-3ds-cam.3dsx:
+      size: 4582200
+      size_str: 4 MiB
+      url: https://github.com/Just-a-Spider/SysMon/releases/download/v0.5.0-dev.1/sysmon-3ds-cam.3dsx
+    sysmon-3ds-cam.cia:
+      size: 4699072
+      size_str: 4 MiB
+      url: https://github.com/Just-a-Spider/SysMon/releases/download/v0.5.0-dev.1/sysmon-3ds-cam.cia
+    sysmon-3ds.3dsx:
+      size: 4570076
+      size_str: 4 MiB
+      url: https://github.com/Just-a-Spider/SysMon/releases/download/v0.5.0-dev.1/sysmon-3ds.3dsx
+    sysmon-3ds.cia:
+      size: 4690880
+      size_str: 4 MiB
+      url: https://github.com/Just-a-Spider/SysMon/releases/download/v0.5.0-dev.1/sysmon-3ds.cia
+    sysmon-server-0.5.0-1_amd64.deb:
+      size: 6123352
+      size_str: 5 MiB
+      url: https://github.com/Just-a-Spider/SysMon/releases/download/v0.5.0-dev.1/sysmon-server-0.5.0-1_amd64.deb
+  qr:
+    sysmon-3ds-cam.cia: https://db.universal-team.net/assets/images/qr/prerelease/sysmon-3ds-cam-cia.png
+    sysmon-3ds.cia: https://db.universal-team.net/assets/images/qr/prerelease/sysmon-3ds-cia.png
+  update_notes: '<p dir="auto"><strong>Full Changelog</strong>: <a class="commit-link"
+    href="https://github.com/Just-a-Spider/SysMon/compare/v0.4.0...v0.5.0-dev.1"><tt>v0.4.0...v0.5.0-dev.1</tt></a></p>'
+  update_notes_md: '**Full Changelog**: https://github.com/Just-a-Spider/SysMon/compare/v0.4.0...v0.5.0-dev.1'
+  updated: '2027-01-02T16:11:59Z'
+  version: v0.5.0-dev.1
+  version_title: v0.5.0-dev.1
 qr:
   sysmon-3ds.cia: https://db.universal-team.net/assets/images/qr/sysmon-3ds-cia.png
 screenshots:
