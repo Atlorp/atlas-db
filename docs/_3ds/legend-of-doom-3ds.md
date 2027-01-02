@@ -26,7 +26,7 @@ llm_generation: 'yes'
 qr:
   legend-of-doom-3ds-v0.4.0.cia: https://db.universal-team.net/assets/images/qr/legend-of-doom-3ds-v0-4-0-cia.png
 source: https://github.com/tinaut1986/legend-of-doom-3ds
-stars: 8
+stars: 9
 systems:
 - 3DS
 title: Legend of Doom 3DS
